@@ -1,0 +1,2 @@
+This simulation is meant to simulate the production of Ac225 via the Ra226(p, 2n)Ac225 (https://www-nds.iaea.org/medical/rap25ac0.html).
+It uses the beam parameters from the CSU experiment that achieved ~11 MeV peak proton energy
